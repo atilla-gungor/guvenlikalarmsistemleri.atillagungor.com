@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guvenlikalarmsistemleri.atillagungor.com/sitemap.xml
